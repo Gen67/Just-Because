@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Akaya+Telivigala&family=Allura&family=Inspiration&family=Mrs+Saint+Delafield&display=swap');
+
+body{
+    background-color: rgb(245, 148, 164);
+}
+
+
+.header{
+     position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;    
+    z-index: 100;
+    background-color: rgb(164, 10, 61);
+    justify-content: space-between;
+}
+
+h1{
+    margin: 0;
+    color: rgb(255, 255, 255);
+    font-family: "Inspiration", cursive;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 75px;
+    text-align: center;
+}
+
+p{
+    margin: 0;
+    color: azure;
+    font-size: 35px;
+}
+
+
+
+.middle-header{
+    margin-left: 10%;
+    align-items: center;
+    justify-content: center;
+    margin-right: 80px;
+}
+
+.right-header{
+    justify-content: right;
+    margin-right: 30px;
+}
+
+
+.icons{
+    width: 35px;
+    margin: 0;
+}
+
+
+.intro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 95px;
+    width: 100%;
+    height: 85vh;
+    background-image: url(images/introBg.jpg);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.intro-info{
+    width: 600px;
+      font-family: "Akaya Telivigala";
+     font-weight: 400;
+     font-style: normal;
+}
