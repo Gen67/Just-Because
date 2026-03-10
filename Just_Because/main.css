@@ -200,3 +200,15 @@ p{
     width: 500px;
     height: 30vh;
 }
+
+
+
+.name{
+     font-family: "Akaya Telivigala";
+     font-weight: 400;
+     font-style: normal;
+     border-radius: 20px;
+     border: none;
+     width: 200px;
+     padding-left: 10px;
+}
