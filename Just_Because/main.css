@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Akaya+Telivigala&family=Allura&family=Inspiration&family=Mrs+Saint+Delafield&display=swap');
 
 body{
-    background-color: rgb(245, 148, 164);
+    background-color: rgb(149, 74, 87);
 }
 
 
@@ -11,9 +11,11 @@ body{
     left: 0;
     right: 0;
     display: flex;
-    align-items: center;    
+    align-items: center;   
+    justify-content: center; 
     z-index: 100;
-    background-color: rgb(164, 10, 61);
+    background-color: rgb(160, 7, 91);
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
     justify-content: space-between;
 }
 
@@ -25,6 +27,7 @@ h1{
     font-style: normal;
     font-size: 75px;
     text-align: center;
+    background-color: transparent;
 }
 
 p{
@@ -36,7 +39,7 @@ p{
 
 
 .middle-header{
-    margin-left: 10%;
+    margin-left: 15%;
     align-items: center;
     justify-content: center;
     margin-right: 80px;
@@ -64,6 +67,7 @@ p{
     height: 85vh;
     background-image: url(images/introBg.jpg);
     background-size: cover;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
     border-radius: 20px;
 }
 
@@ -72,4 +76,127 @@ p{
       font-family: "Akaya Telivigala";
      font-weight: 400;
      font-style: normal;
+}
+
+
+.contact-us-btn{
+    margin-top: 20px;
+    font-size: 20px;
+     font-family: "Akaya Telivigala";
+     width: 190px;
+     height: 50px;
+     color: white;
+     font-weight: 600;
+     background-color: rgba(159, 28, 50, 0.879);
+     box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+     border-color: white;
+     border: 1px solid whitesmoke;
+     cursor: pointer;
+     transition: 0.5s;
+     border-radius: 15px;
+}
+
+.contact-us-btn:hover{
+    width: 250px;
+    height: 70px;
+    text-decoration: underline;
+    font-size: 25px;
+}
+
+.my-works{
+    display: flex;
+    flex-direction: column; 
+    border: 1px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    margin-top: 20px;
+    display: flex;
+    height: 100vh;
+}
+
+.works{
+    width: 100%;
+    border-radius: 20px;
+    background-color: rgb(160, 7, 91);
+    margin-bottom: 20px;
+}
+
+.display{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    height: 500px;
+    width: 100%;
+    background-color: rgb(188, 70, 163);
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+    border-radius: 20px;
+    margin-top: 5px;
+}
+
+.flower-name{
+    color: black;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+
+
+.card{
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(244, 75, 227);
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+    border-radius: 10px;
+    width: 300px;
+    height: 360px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.card:hover{
+    width: 350px;
+    height: 380px;
+    box-shadow: rgba(253, 2, 173, 0.4) 0px 0px 0px 2px, rgba(255, 69, 221, 0.65) 0px 4px 6px -1px, rgba(250, 46, 199, 0.08) 0px 1px 0px inset;
+}
+
+
+
+.flower-images{
+    border: 2px solid rgb(255, 134, 154);
+   box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+   border-radius: 10px; 
+   width: 250px;
+    height: 210px;
+}
+
+.flower-description{
+    margin-top: 20px;
+    color: black;
+    font-size: 15px;
+}
+
+
+.order-now{
+    margin-top: 500px;
+    height: 80vh;
+}
+
+.order-section{
+    display: flex;
+    background-color: rgba(65, 8, 65, 0.274);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+    border: 3px solid white;
+    border-radius: 15px;
+    height: 80vh;
+ 
+}
+.order{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 30vh;
 }
