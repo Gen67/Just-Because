@@ -179,17 +179,22 @@ p{
 
 
 .order-now{
+    display: flex;
     margin-top: 500px;
     height: 80vh;
+    background-color: rgba(65, 8, 65, 0.274);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset; 
+    border-radius: 20px;
 }
 
 .order-section{
-    display: flex;
-    background-color: rgba(65, 8, 65, 0.274);
-    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+    display: grid;
+    justify-content: center;
+    width: 50%;
+    height: 80vh;
     border: 3px solid white;
     border-radius: 15px;
-    height: 80vh;
+
  
 }
 .order{
@@ -198,17 +203,112 @@ p{
     justify-content: center;
     align-items: center;
     width: 500px;
-    height: 30vh;
 }
 
+
+.input-name{
+    font-size: 15px;
+    margin: 0;
+    margin-right: 5px;
+}
 
 
 .name{
      font-family: "Akaya Telivigala";
      font-weight: 400;
      font-style: normal;
-     border-radius: 20px;
      border: none;
      width: 200px;
-     padding-left: 10px;
+     background-color: transparent;
+     border-bottom: 1px solid white ;
+     margin-right: 20px;
+}
+.name::not(:placeholder-shown){
+    color: white;
+    border: transparent;
+}
+
+.name::placeholder{ 
+    color: black;
+    font-size: 15px;
+}
+
+.name-part,.contact-part{
+    margin: 0;
+    display: flex;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+
+.message-input{
+    width: 300px;
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid white ;
+}
+.message-input::placeholder{
+    color: black;
+    font-size: 15px;
+    font-family: "Akaya Telivigala";
+     font-weight: 400;
+     font-style: normal;
+}
+
+.order-btn{
+    margin-top: 20px;
+    width: 250px;
+    background-color: rgb(99, 15, 102);
+    border-radius: 30px;
+     color: rgb(255, 255, 255);
+    font-family: "Inspiration", cursive;
+    font-weight: 700;
+    font-size: 30px;
+}
+.more-about-us{
+    padding-top: 20px;
+    display: flex;
+    background-color: rgb(49, 25, 47);
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+    border-radius: 30px;
+    margin-bottom: 70px;
+    width: 500px;
+}
+
+.profile{
+    margin-top: 5px;
+    margin-left: 20px;
+    border-radius: 50px;
+    width: 100px;
+    height: 100px;
+    border: 1px solid white;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    transition: 0.5s;
+    
+}
+
+
+
+
+.profile:hover{
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+   box-shadow: rgba(189, 188, 188, 0.137) 0px 54px 55px, rgba(71, 71, 71, 0.12) 0px -12px 30px, rgba(65, 61, 61, 0.12) 0px 4px 6px, rgba(90, 89, 89, 0.17) 0px 12px 13px, rgba(20, 20, 20, 0.13) 0px -3px 5px;
+}
+
+
+
+.more-social-medias{
+    border: 3px solid white;
+    border-radius: 15px;
+    height: 80vh;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+
+.more-about-us-text{
+    font-size: 20px;
 }
