@@ -52,8 +52,10 @@ p{
 
 
 .icons{
-    width: 35px;
-    margin: 0;
+    width: 25px;
+    height: 25px;
+    align-items: center;
+
 }
 
 
@@ -264,6 +266,7 @@ p{
     font-family: "Inspiration", cursive;
     font-weight: 700;
     font-size: 30px;
+    cursor: pointer;
 }
 .more-about-us{
     padding-top: 20px;
@@ -273,6 +276,7 @@ p{
     border-radius: 30px;
     margin-bottom: 70px;
     width: 500px;
+    justify-content: center;
 }
 
 .profile{
@@ -285,14 +289,15 @@ p{
     box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
     transition: 0.5s;
     
+    
 }
 
 
 
 
 .profile:hover{
-    width: 200px;
-    height: 200px;
+    width: 150px;
+    height: 150px;
     border-radius: 30px;
    box-shadow: rgba(189, 188, 188, 0.137) 0px 54px 55px, rgba(71, 71, 71, 0.12) 0px -12px 30px, rgba(65, 61, 61, 0.12) 0px 4px 6px, rgba(90, 89, 89, 0.17) 0px 12px 13px, rgba(20, 20, 20, 0.13) 0px -3px 5px;
 }
@@ -300,15 +305,43 @@ p{
 
 
 .more-social-medias{
+    display: flex;
+    flex-direction: column;
     border: 3px solid white;
     border-radius: 15px;
     height: 80vh;
     width: 50%;
-    display: flex;
-    justify-content: center;
+    align-items: center;
 }
 
 
-.more-about-us-text{
+.more-about-us-text{  
     font-size: 20px;
 }
+
+.note{
+    display: grid;
+    font-family: "Akaya Telivigala";
+    text-align: center;
+    gap: 20px;
+    background-color: rgb(49, 25, 47);
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+    border-radius: 30px;
+    width: 500px;
+    height: 200px;
+}
+    
+
+
+.text{
+    font-size: 25px;
+    align-items: center;
+}
+
+.social{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 25%;
+}
+
